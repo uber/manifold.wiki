@@ -2,10 +2,10 @@
 
 ### Table of Contents
 
-- [Vision Statement][1]
-- [Features][2]
+- Vision Statement
+- Features
   - Support more model types
-    - Multi-class classfication
+    - Multi-class classification
     - Ranking / recommendation model types
   - Support more feature types
     - Geospatial feature
