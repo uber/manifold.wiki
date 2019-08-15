@@ -1,1 +1,1 @@
-Welcome to Manifold wiki! Please checkout our one-year roadmap here.
+Welcome to Manifold wiki! Please checkout our one-year roadmap [here](https://github.com/uber/manifold/wiki/Manifold-one-year-roadmap).
