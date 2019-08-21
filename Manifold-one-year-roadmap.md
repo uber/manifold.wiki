@@ -26,11 +26,12 @@ Features:
     - Automatic segmentation by difference between models' performance
     - Allowing picking single / multiple models' performance for automatic segmentation
 - Architecture improvement for performance, scalability and flexibility
-  - [P1] Support tensor-based internal data representation
   - [P0] Allow data joining to support customized or derived model comparison metrics
-  - [P1] Align chart level API to enable easy development of coordinated visualization
   - [P0] Use async instead of sync for intensive data computation
+  - [P1] Support tensor-based internal data representation
+  - [P1] Align chart level API to enable easy development of coordinated visualization
   - [P1] Computation in non-UI thread
+  - [P1] Remove unnecessary dependencies: antd, mathjs
 - Metadata user customization
   - [P2] Allow users to change model names
   - [P2] Allow users to change feature types
@@ -46,4 +47,5 @@ Features:
   - √ Add in-UI documentation
   - [P0] Create practical examples using public datasets
   - [P0] Add on-screen tooltips
+
 
