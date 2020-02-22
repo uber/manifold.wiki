@@ -34,6 +34,7 @@ Features:
   - [P2] Integration with Tensorboard
 - User experience and user education
   - √ Add in-UI documentation
+  - [P0] Improve error messages for input data
   - [P0] Add on-screen tooltips
   - [P1] Create practical examples using public datasets
 - Visualization innovation
