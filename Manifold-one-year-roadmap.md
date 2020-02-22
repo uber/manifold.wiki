@@ -38,7 +38,7 @@ Features:
   - [P0] Add on-screen tooltips
   - [P1] Create practical examples using public datasets
 - Visualization innovation
-  - [P2] Clearer visual encoding for heatmap overlays in geo-spatial data 
+  - [P2] [Clearer visual encoding for heatmap overlays in geo-spatial data](https://github.com/uber/manifold/issues/36)
 - Explorative topics
   - [P1] Ways to surface bias as well as variance for selected data slice (currently we focus on bias)
   - [P1] Ways to surface conditional feature distribution for selected data slice (currently only absolute feature distribution is shown)
